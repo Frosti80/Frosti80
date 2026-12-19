@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Frosti80/Astra/main/docs/media/violet.gif" width="840" alt="Meteors crossing a violet spiral galaxy"></p>
+<p align="center"><img src="./frosti-profile-banner.gif" width="840" alt="Meteors crossing a violet spiral galaxy"></p>
 
 # Frosti.
 
