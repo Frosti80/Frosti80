@@ -1,16 +1,19 @@
-## Hi there 👋
+<p align="center"><img src="https://raw.githubusercontent.com/Frosti80/Astra/main/docs/media/violet.gif" width="840" alt="Meteors crossing a violet spiral galaxy"></p>
 
-<!--
-**Frosti80/Frosti80** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Frosti.
 
-Here are some ideas to get you started:
+Software engineer. Building anything that seems reasonable. 
+Currently working on Sara AI and exploring alternative approaches
+to machine intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Obsessed on:
+
+- Language model architectures
+- Associative memory and retrieval systems
+- Inference optimisation and algorithmic complexity
+
+Also sometimes interested in gamedev and random stuff as well.
+
+### Philosophy
+
+*there is probably a more efficient way to do this*
